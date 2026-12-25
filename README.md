@@ -61,7 +61,7 @@ From the Branch Office laptop:
 
 Same here: the first two should work and the last one should fail.
 
-Note: the first ping may time out, so just run it again.k
+Note: the first ping may time out, so just run it again
 
 ## Verification
 - `ping` from the developer laptops
